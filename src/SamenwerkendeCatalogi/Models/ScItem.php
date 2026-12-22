@@ -38,7 +38,7 @@ class ScItem extends Item
      *
      * @return array
      */
-    private function assignDoelgroepen($doelgroepen = [], $doelgroepTerm): array
+    private function assignDoelgroepen($doelgroepen, $doelgroepTerm): array
     {
         switch ($doelgroepTerm->slug) {
             case 'bewoners':
