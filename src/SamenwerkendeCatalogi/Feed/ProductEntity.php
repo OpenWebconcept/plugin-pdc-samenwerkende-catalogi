@@ -17,7 +17,7 @@ class ProductEntity
     protected array $args;
     protected SettingsPageOptions $settings;
 
-    public function __construct(FeedServiceProvider $feed, array $args = [], SettingsPageOptions $settings)
+    public function __construct(FeedServiceProvider $feed, array $args, SettingsPageOptions $settings)
     {
         $this->feed     = $feed;
         $this->args     = $args;
