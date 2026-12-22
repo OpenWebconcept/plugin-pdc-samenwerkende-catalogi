@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Version 2.3.1
+
+### Fix
+
+- Resolve PHP 8 deprecations
+
 ## Version 2.3.0
 
 ### Chore
